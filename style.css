@@ -1,0 +1,108 @@
+:root {
+    --dark-bg-color: #111;
+    --dark-middle-color: #ddd;
+    --dark-front-color: #eee;
+    --dark-logo-color: #444;
+
+    --logo-offset: 8rem;
+}
+
+body {
+    background: #111;
+    padding: 1rem;
+
+    align-items: center;
+}
+
+h1 {
+    font-family: "Doto", sans-serif;
+    font-size: 3rem;
+}
+
+hr.solid {
+    margin-top: 2rem;
+    border-top: 3px solid black;
+    border-radius: 5px;
+    width: 80%;
+}
+
+#canvas {
+    position: relative;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    min-height: 90vh;
+    max-width: 1200px;
+
+    margin: calc(var(--logo-offset) + 1rem) auto 2rem;
+    justify-content: center;
+}
+
+#left-flair {
+    z-index: -1;
+    pointer-events: none;
+    position: absolute;
+    top: -10rem;
+    left: -5rem;
+    color: white;
+}
+
+#logo {
+    position: absolute;
+    top: calc(-1 * var(--logo-offset));
+    right: -1rem;
+    rotate: 5deg;
+    z-index: 10;
+
+    width: fit-content;
+    margin-inline: auto; /* for centering */
+    background: var(--dark-logo-color);
+
+    color: white;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+nav{
+    border: 2px solid #000;
+    border-top: 0px;
+
+    padding: 1rem;
+    background: var(--dark-middle-color);
+}
+
+#center-page {
+    text-align: center;
+    padding: 1rem;
+
+    background-color: var(--dark-front-color);
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+}
+
+#content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+#proj-container {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-content: start;
+    gap: 1rem;
+    overflow-y: auto;
+    min-height: 0;
+    width: 100%;
+    flex: 1;
+
+    margin: 0 auto;
+    background-color: var(--dark-front-color);
+}
+
+.proj {
+    aspect-ratio: 1;
+    background-color: var(--dark-bg-color);
+}
+
