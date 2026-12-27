@@ -1,10 +1,10 @@
 :root {
     --dark-bg-color: #111;
-    --dark-middle-color: #ddd;
+    --dark-middle-color: #ccc;
     --dark-front-color: #eee;
     --dark-logo-color: #444;
 
-    --logo-offset: 8rem;
+    --logo-offset:7rem;
 }
 
 body {
@@ -12,11 +12,6 @@ body {
     padding: 1rem;
 
     align-items: center;
-}
-
-h1 {
-    font-family: "Doto", sans-serif;
-    font-size: 3rem;
 }
 
 hr.solid {
@@ -37,30 +32,43 @@ hr.solid {
     justify-content: center;
 }
 
-#left-flair {
+.left-flair {
     z-index: -1;
-    pointer-events: none;
     position: absolute;
+    color: white;
+}
+
+#top-left-flair {
     top: -10rem;
     left: -5rem;
-    color: white;
+}
+
+#bottom-left-flair {
+    bottom: 20rem;
+    left: 2rem;
 }
 
 #logo {
     position: absolute;
     top: calc(-1 * var(--logo-offset));
     right: -1rem;
-    rotate: 5deg;
     z-index: 10;
 
     width: fit-content;
     margin-inline: auto; /* for centering */
-    background: var(--dark-logo-color);
 
-    color: white;
     padding: 10px;
-    border: 2px solid black;
-    border-radius: 10px;
+}
+
+.dot-art {
+    color: white;
+    font-family: monospace;
+}
+
+#navbar {
+    max-height: 500px;
+    border-radius: 10px 0 0 10px;
+    overflow-y: auto;
 }
 
 nav{
@@ -78,6 +86,8 @@ nav{
     background-color: var(--dark-front-color);
     border-right: 2px solid black;
     border-bottom: 2px solid black;
+
+    border-radius: 0 10px 10px 10px;
 }
 
 #content {
@@ -92,7 +102,7 @@ nav{
     grid-template-columns: repeat(2, 1fr);
     align-content: start;
     gap: 1rem;
-    overflow-y: auto;
+    overflow: hidden;
     min-height: 0;
     width: 100%;
     flex: 1;
@@ -103,6 +113,15 @@ nav{
 
 .proj {
     aspect-ratio: 1;
+    position: relative;
     background-color: var(--dark-bg-color);
+}
+
+.proj-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 

@@ -1,0 +1,14 @@
+[
+  {
+    "title": "EHC - Rover",
+    "description": "",
+    "image": "images/rover.png",
+    "link": "project.html"
+  },
+  {
+    "title": "BORB - Curious the AI",
+    "description": "",
+    "image": "images/borb.png",
+    "link": "curious-ai.html"
+  }
+]
