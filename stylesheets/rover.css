@@ -1,0 +1,19 @@
+figure {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+#player {
+    width: 100%;
+    max-width: 640px;
+
+    padding-top: 20px;
+    display: block;
+}
+
+figcaption {
+    font-style: italic;
+    color: #A9A9A9;
+    text-align: center;
+    margin-top: 0.5rem;
+}
