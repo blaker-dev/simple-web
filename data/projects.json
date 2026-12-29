@@ -2,13 +2,13 @@
   {
     "title": "EHC - Rover",
     "description": "",
-    "image": "/images/rover.png",
-    "link": "/pages/rover-thumb.html"
+    "image": "/images/rover-thumb.png",
+    "link": "/pages/rover.html"
   },
   {
     "title": "BORB - Curious the AI",
     "description": "",
-    "image": "/images/borb.png",
-    "link": "/pages/borb-thumb.html"
+    "image": "/images/borb-thumb.png",
+    "link": "/pages/borb.html"
   }
 ]
