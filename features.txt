@@ -1,7 +1,0 @@
-
-What to Include:
-    - About (make this the root)
-    - Professional
-    - Hobbies
-        - Goodreads
-        - Personal Interests
