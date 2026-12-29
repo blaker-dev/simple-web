@@ -3,6 +3,7 @@
 <head>
 	<meta charset="UTF-8">
     <link rel="stylesheet" href="/stylesheets/style.css">
+    <link rel="stylesheet" href="/stylesheets/borb.css">
     <link href="https://fonts.googleapis.com/css2?family=Doto:wght,ROND@400,100&display=swap" rel="stylesheet">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
 	<title>borb - blaker-dev</title>
@@ -77,8 +78,35 @@
 
         <div id="center-page">
             <div id="content"> 
-                <h1>Summary</h1>
-                <p></p>
+                <section id="about">
+                    <h1>About</h1>
+                    <p>Borb is a project inspired by <a href="https://pinos.world/">Pino</a> the curious AI bird. My goal  with this project is to learn about mcp servers, tools, system prompts, and even ai training. I hope to create a autotelic agent that is self guided and learns through research and practice.</p>
+                </section>
+
+                <hr class="solid">
+
+                <section id="where">
+                    <h1>Where I'm At</h1>
+                    <p>Currently, borb is based on the open model Qwen3:8b. This is serving as the pretrained model to experiement with custom mcp tools and system prompts.</p>
+                </section>
+
+                <hr class="solid">
+                
+                <section id="next">
+                    <h1>What Next?</h1>
+                    <ui>
+                        <li>Create a Naive Model</li>
+                        <li>Create a World for Borb to navigate</li>
+                        <li>Design a system prompt that defines "curious ai"</li>
+                        <li>Design a loop where Borb calls the necessary tools and learns over time</li>
+                    </ui>
+                </section>
+
+                <figure>
+                    <img src="/images/first-borb.png">
+                    <figcaption>the first chat with borb!</figcaption>
+                </figure>
+                <script src="/js/borb.js"></script>
             </div>
         </div>
 </body>
